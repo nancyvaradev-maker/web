@@ -4,7 +4,7 @@ export function Stamp({ className = "" }: { className?: string }) {
       viewBox="0 0 200 200"
       className={`text-violet-deep ${className}`}
       role="img"
-      aria-label="Sello: Contadora Pública, matrícula F242 T452 CPCECABA"
+      aria-label="Sello: Contadora Pública, matrículas F242 T452 CPCECABA y N° 2.874 CPCESL"
     >
       <defs>
         <path id="stamp-ring" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0" />
@@ -18,7 +18,7 @@ export function Stamp({ className = "" }: { className?: string }) {
         fontSize="13"
         letterSpacing="3.2"
       >
-        <textPath href="#stamp-ring">CONTADORA PÚBLICA · CPCECABA · F242 T452 ·</textPath>
+        <textPath href="#stamp-ring">CONTADORA PÚBLICA · CPCECABA · CPCESL ·</textPath>
       </text>
       <text
         x="100"

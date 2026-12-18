@@ -35,10 +35,12 @@ export default function ContactoPage() {
                 </a>
               </dd>
             </div>
-            <div className="py-5">
-              <dt className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink/55">Matrícula</dt>
-              <dd className="mt-1 font-mono text-lg text-ink">{studio.credential}</dd>
-            </div>
+            {studio.credentials.map((item) => (
+              <div key={item.council} className="border-b border-line py-5 last:border-0">
+                <dt className="font-mono text-[11px] uppercase tracking-[0.2em] text-ink/55">{item.council}</dt>
+                <dd className="mt-1 font-mono text-lg text-ink">{item.number}</dd>
+              </div>
+            ))}
           </dl>
           <Stamp className="mt-6 h-32 w-32 -rotate-6" />
         </aside>

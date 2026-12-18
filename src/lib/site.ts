@@ -1,7 +1,10 @@
 export const studio = {
   name: "Nancy Vara",
   role: "Contadora Pública",
-  credential: "F242 T452 CPCECABA",
+  credentials: [
+    { council: "CPCECABA", number: "F242 T452" },
+    { council: "CPCESL", number: "N° 2.874" },
+  ],
   university: "Universidad Nacional de Tres de Febrero",
   email: "cpnancyvara@gmail.com",
   phoneDisplay: "+54 11 2400-1627",
@@ -9,6 +12,10 @@ export const studio = {
   instagram: "https://instagram.com/nancygvara",
   facebook: "https://www.facebook.com/profile.php?id=100092194896400",
 };
+
+export const credentialLine = studio.credentials
+  .map((item) => `${item.number} ${item.council}`)
+  .join(" · ");
 
 export const whatsappGreeting = "Hola Nancy, te escribo desde tu web. Quería hacerte una consulta.";
 

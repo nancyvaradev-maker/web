@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Ledger } from "@/components/ledger";
 import { Stamp } from "@/components/stamp";
 import { getContent } from "@/lib/content-store";
-import { formatDate, studio, whatsappLink } from "@/lib/site";
+import { credentialLine, formatDate, studio, whatsappLink } from "@/lib/site";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata = pageMeta("/");
@@ -102,8 +102,7 @@ export default async function HomePage() {
       <section className="border-b border-ink/15 bg-white/60">
         <dl className="mx-auto grid max-w-6xl grid-cols-2 divide-x divide-ink/15 px-5 md:grid-cols-4">
           {[
-            ["Matrícula", "F242 T452"],
-            ["Consejo", "CPCECABA"],
+            ...studio.credentials.map((item) => [item.council, item.number] as const),
             ["Formación", "UNTREF"],
             ["Servicios", String(services.length).padStart(2, "0")],
           ].map(([label, value]) => (
@@ -195,7 +194,7 @@ export default async function HomePage() {
           </p>
           <div className="mt-8 flex items-center gap-4 border-t border-ink/15 pt-5">
             <p className="font-display text-2xl italic text-ink">Nancy Vara</p>
-            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink/55">{studio.credential}</p>
+            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink/55">{credentialLine}</p>
           </div>
           <Link href="/quienes-somos" className="mt-6 inline-block font-mono text-xs uppercase tracking-[0.16em] text-violet-deep hover:text-ink">
             Leer la presentación completa →

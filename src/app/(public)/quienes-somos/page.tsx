@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import Image from "next/image";
 
 import { Stamp } from "@/components/stamp";
-import { studio, whatsappLink } from "@/lib/site";
+import { credentialLine, studio, whatsappLink } from "@/lib/site";
 import { pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Quiénes somos",
   description:
-    "Nancy Vara, Contadora Pública egresada de la UNTREF. Gestión de pymes, impuestos y flujo de caja. Matrícula CPCECABA.",
+    "Nancy Vara, Contadora Pública egresada de la UNTREF. Gestión de pymes, impuestos y flujo de caja. Matrículas CPCECABA y CPCESL.",
   ...pageMeta("/quienes-somos"),
 };
 
@@ -78,7 +78,7 @@ export default function QuienesSomosPage() {
         <div className="double-rule flex flex-wrap items-baseline justify-between gap-4 border-t border-ink pb-3 pt-5">
           <p className="font-display text-3xl italic text-ink">{studio.name}</p>
           <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ink/60">
-            {studio.role} · {studio.credential}
+            {studio.role} · {credentialLine}
           </p>
         </div>
         <a

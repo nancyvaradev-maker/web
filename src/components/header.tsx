@@ -23,7 +23,7 @@ export function Header() {
             Nancy <em className="text-violet-deep">Vara</em>
           </span>
           <span className="hidden font-mono text-[10px] uppercase tracking-[0.2em] text-ink/55 sm:inline">
-            C.P. · {studio.credential}
+            C.P. · {studio.credentials.map((item) => item.council).join(" · ")}
           </span>
         </Link>
         <nav className="hidden items-center gap-6 lg:flex">

@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     template: "%s · Nancy Vara",
   },
   description:
-    "Asesoría contable para pymes y emprendedores. Monotributo, impuestos, balances, flujo de caja y liquidación de sueldos. Contadora Pública matriculada en CPCECABA.",
+    "Asesoría contable para pymes y emprendedores. Monotributo, impuestos, balances, flujo de caja y liquidación de sueldos. Contadora Pública matriculada en CPCECABA y CPCESL.",
   icons: { icon: "/icon.svg" },
 };
 

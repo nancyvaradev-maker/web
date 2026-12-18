@@ -2,7 +2,7 @@ import Link from "next/link";
 
 import { FacebookIcon, InstagramIcon } from "@/components/social-icons";
 import { Stamp } from "@/components/stamp";
-import { nav, studio, whatsappLink } from "@/lib/site";
+import { credentialLine, nav, studio, whatsappLink } from "@/lib/site";
 
 export function Footer() {
   return (
@@ -81,7 +81,7 @@ export function Footer() {
       <div className="border-t border-paper/10">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-4 font-mono text-[11px] uppercase tracking-[0.16em] text-paper/50">
           <p>
-            {studio.name} · {studio.role} · {studio.credential} · UNTREF
+            {studio.name} · {studio.role} · {credentialLine} · UNTREF
           </p>
           <Link href="/login" className="hover:text-paper">
             Login
